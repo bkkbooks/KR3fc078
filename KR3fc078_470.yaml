@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/470
+seq: 470
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 千日又並入若干小餘而求其盈朒也附求綱紀法置朞實四十八萬九千四百二十八四而一得一十二萬二千三百五十七以二分下消息積三千七百八加之得一十二萬六千六十五為盈積度減之得一十一萬八千六百四十九為朒積度以消息積二之得七千四百一十六為法以陰盈積度得十七以除朒積度得十六即以十六為進綱十七為退紀也烏程汪曰楨校
+  hash: sha256:e7b793bd50866c19f7c91b0306b7d1f46d88600067439d176cf7722807d5857a
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:7f0a82adb9e3cc49bf406453cf3aa866ec36648139dae4575267da2b6990c76a

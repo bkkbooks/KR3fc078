@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/297
+seq: 297
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第一垛即三角變垛第二垛第二垛合六箇三角三乘垛而成一箇自一層起四箇自二層起一箇自三層起第三自垛合十二箇三角四乘垛而成一箇自一層起七箇此數遞增三自二層起四箇此依平方數遞增自三層起第四垛合二十箇三角五乘垛而成一箇自一層起十箇自二層起九箇自三層起第五垛以下可類推三角再變垛有層求積術第一垛有方有隅方以層為高隅以層減一為高第二垛以下皆有方有廉有隅方以層為高廉以層減一為高隅以層減二為高
+  hash: sha256:12decfc1d5735bee1967e06ae18f6a375ca1a145a4117ece2df8e55efe5ad7fa
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:27ddc7d2af605f23fb5dc42f80b7db9152069a2a4cba0fd8801b82f360bfc72f

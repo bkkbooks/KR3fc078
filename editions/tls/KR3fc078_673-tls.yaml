@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/673
+seq: 673
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:c9916f68ffb8450c609eefca19080d7cc5343dbb8c9f54224b171cbb5bcf5518

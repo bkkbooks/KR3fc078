@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/653
+seq: 653
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 有借積度求平引度之級數卽可是平引度求借積度之級數款三十五法詳級數回求最卑後卑徑爲首率矢率爲第二率推得連比例無窮率數其和與距心線等款三十六準十七款有比例一率距心線一二率距心線二三距心線二率卑徑相較三卑徑較率易卑徑三率卑徑四率相卑徑位則卑徑較四率較率較則得矢率得矢率以矢率減卑徑較爲甲率復以卑徑乘之以距心線除之得第三率以第三率減甲率爲乙率復以卑徑乘之
+  hash: sha256:82be1207342792a786feb2516add3ac382fce4246663ed8bdfb60379ccb775ca
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:dffd074684fd3385ea103e37bc6248525f9ceda212c8769b6be47ad308c8a03b

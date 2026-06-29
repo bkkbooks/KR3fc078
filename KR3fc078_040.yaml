@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/40
+seq: 40
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 倍割徑差以全徑乘之以全徑加割徑差除之為用數置用數如法約之知應用幾個尖錐積乃置應用最下一層尖錐積以用數乘之以半徑除之用減上一層尖錐積再以用數乘之以半徑除之再以減上一層尖錐積如此遞減遞乘遞除至最上一層乘除畢平方開之得弧背真數依表化為度分秒正割求弧背三術立天元一為六十度割徑差加二得以天元除之得為乘乃置第一術諸尖錐積其各乘數即命為六十度割徑差各乘數乃以天元乘數逐層乘之其最上
+  hash: sha256:940848dc4a4190a0865a5dab6e14768ad3e69c972241107f4eb25150ae006f19
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:f0811a453d12e1becccee02bf30888d4d8110906d0827231907cf88ae0f1b457

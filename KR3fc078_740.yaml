@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/740
+seq: 740
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右七乘垛頂格八乘垛五十六乘之低一格九乘垛二百八十乘之再低一格並列併之即地之小級也垛積全表載垛積比類兹僅列一至九乘垛以釋細草也附蟬聯垛積表法列諸一為甲行次列諸平方數為乙一行降二格復列
+  hash: sha256:3f7148dfce7ff8fdf9ca37076625084e8c3aff4b37cbd38720b37825e18ed0ae
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:cc6c9a58c1fa61d7ab01ecbde7f589c051afa04c3706a86f7634a124ce977659

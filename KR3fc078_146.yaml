@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/146
+seq: 146
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二乘支垛者三角二乘垛之分支也方垛即三箇三角一
+  hash: sha256:27e0d4696f149597e3cfbe8823e0e77edd2f84f829f958e5437916928f056cee
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:d56885e683bd0628aecc172cde241010dd0143c3204fc9302ee5821888b27d7a

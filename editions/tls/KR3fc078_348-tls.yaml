@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/348
+seq: 348
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 今有股羃減弦較較與股乘句等只云句羃加弦較和與句乘弦同問股幾何荅曰四步草曰立天元一爲股自之得太立地元一爲句弦和以除之得爲句弦較以減句弦和得爲二之句以天元股乘之得爲二之直積寄左然後置地元以天元减之得爲弦較較以減天元羃得又二之得爲同數與左相消得爲今式次置二之句由之得爲四之句羃置天元以地元加之得爲弦和和以二之句減之得爲弦較和四之得以加四之句羃得爲四段句羃加弦較和寄左然後置句弦較以地元加之得爲二之弦以倍句乘之得爲同數與左相消得半之得爲云式乃以互隱通分法消之置今云兩式其有行同爲不須乘便以右式直減左式得半之得以爲右行復與今式相
+  hash: sha256:af2eddc6a97f21fb7c6ecbaf54fe6bb361178f6c8b1c92c315e7e43ed654c6ce
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:aff7cb99c72deed58dc52bcaefe84270bf17dddabfb8adc3501c33ad5cd43d4e

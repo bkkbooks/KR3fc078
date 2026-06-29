@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/36
+seq: 36
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 置正切以約法約之知應用幾個尖錐積乃置應用之最下尖錐積以正切冪乘之以半徑冪除之以減上一層尖錐積再以正切冪乘之以半徑冪除之再以減上一層尖錐積再以正切冪乘之以半徑冪除之如此遞減遞乘遞除至最上一層乘除畢復以正切乘之以半徑除之為圓外積再以半徑除之為弧切差以減正切得弧背真數依表代為度分秒正割求弧背術置正切術所用正負諸尖錐加四十五度正切負自之即正割求弧背諸尖錐也其乘法如天元術依法求得二十個尖錐積于左
+  hash: sha256:403c85d75e8824f8e689788ce02c74052158b8ee632c85db761852b754990de9
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:84de06d42092aff2fb768075f6abdd854bc85adce70243085ba49b56052b1dff

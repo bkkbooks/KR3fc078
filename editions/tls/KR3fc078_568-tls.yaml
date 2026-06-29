@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/568
+seq: 568
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 海甯李善蘭學第一術以角求積設有實引角若干度求橢圜面積爲平引求平圜面積角一率小半徑二率大半徑三率實引正切四率平圜面積角正切求較角一率半徑二率兩心差三率平圜面積角正弦四率較角正弦以較角加減面積角最高後加最卑後減得借積度求積差一率半徑二率兩心差三率借積度正弦
+  hash: sha256:f27de259a9c43fb32b078426ac8758f0d23ec0fc0b43e2ceb604b22558719a14
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:1667e50b09e2272cac1304a7b4b959bac3ac31c0fa550b520790521725958064

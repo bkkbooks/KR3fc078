@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/52
+seq: 52
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 置弧背真數以約法約之知應用幾個尖錐乃置應用之最下尖錐積以弧背冪乘之以半徑冪除之加入上一層尖錐積再以弧背冪乘之以半徑冪除之如此遞加遞乘遞除至最上一層乘除畢加入半徑即正割也南滙張文虎校
+  hash: sha256:dfb0d5ee632ae7ac548e4df6830369ac4e0a586bc5f505dd5ef0463098194e02
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:a54ae02eb6e2ac6dbf6748995c4b79bb6264a08aea8c6894073ecea7b56672cf

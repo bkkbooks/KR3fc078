@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/115
+seq: 115
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 解曰以正數自乘十三次大於十三乘尖錐積則十三乘尖錐積以正數除十四次己不滿法十四乘以下諸尖錐必愈不滿法矣故竟命十三乘尖錐爲最下一層十四乘以下俱去不用也後俱仿此求四之對數法置二之對數三一三倍之得六二六卽四之對數也解曰正數可以乘除得者對數卽可以加減得正數以二自乘得四故以二之對數倍之卽成四之對數求五之對數法置十之對數一以二之對數三一三減之得六九八九七卽五之對數也
+  hash: sha256:5090ad4b04c907b00ca937718487e786433099b713a98e50a6bcb331f4735811
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:36894ed20cea6f62333f7b7bdec31b11df78d7c6a2fd78630e467211c3ec145d

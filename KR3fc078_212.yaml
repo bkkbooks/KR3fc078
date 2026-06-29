@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/212
+seq: 212
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 海寧李善蘭學表各格三角自乘垛圖
+  hash: sha256:bed636834a0d3065f00e1d7f7a8a2b939cce8df5db9e5af18d4b4f1fe99ceb0c
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:d8a22d1e0bdc6f7bdcd3bab083b40dc91aab69e0be2dcb5b2807b50801b1e886

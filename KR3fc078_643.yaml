@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/643
+seq: 643
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 變之得開平方得壬午乃以壬為心以壬午為半徑旋規作弧如氐午與寅卯線遇于午點即又一心也有一心有橢圜周二點及一切線不知切點求餘一心款二十九甲乙為橢圜周二點丙丁為切線法作心戊線正交丙丁于己令心己與己戊等次以戊為外心甲心內心甲心距為曲線各點距二心之較作一雙曲線之弧如子寅又以乙為內心乙心距為各點距二心之較仍以戊為外心作一變曲線之弧如丑寅二弧
+  hash: sha256:a65a5e374cac135573e1a8a4912b988f9630afb4fd8c8d34a64253f5db3f2fb9
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:d6b436ee04b164dadcc5c45373d5bd5849ac4c4ba3a2b02e30d4cf857f4b7985

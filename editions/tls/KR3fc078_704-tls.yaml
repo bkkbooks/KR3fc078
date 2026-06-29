@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/704
+seq: 704
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 命方面爲甲一乘尖錐爲乙二乘尖錐爲丙三乘尖錐爲丁四乘尖錐爲戊五乘尖錐爲己六乘尖錐爲庚七乘尖錐爲辛八乘尖錐爲壬九乘尖錐爲癸十乘尖錐爲子一乘尖錐
+  hash: sha256:93e721517372615e492947781bbf6ff517211304d9258b27125a44f401076c57
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:a3cb685182a421ea33e233ea72913fdad7db3f95760fc15794ba7734b8100ceb

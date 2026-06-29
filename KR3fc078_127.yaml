@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/127
+seq: 127
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 海寧李善蘭學垛積為少廣一支而元郭太史以步躔離近汪氏孝嬰以釋遞兼董氏方立以推割圜西人代數微分中所有級數大半皆是其用亦廣矣哉顧厯來算書中不恆見惟元朱氏玉鑑茭草形段如象招數果垛疉藏諸門為垛積術然其意在發明天元一故言之不詳亦無條理汪風董氏之書有條理矣然一但言三角垛一但言四角垛餘皆不及則亦不備今所述有表有圖有法分條別派詳細言之欲令習算家和垛積之術於九章外別立一幟其說自善蘭始
+  hash: sha256:22c97baf080530c4afed30c55caf3d9774780ee66dd0c81029e07a0acc97aac7
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:a1eb71257f6e5ac551c24ed696e5a1162017f0cb82416bebf4c92c264242dc4b

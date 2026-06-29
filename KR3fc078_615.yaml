@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/615
+seq: 615
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二率兩心差倍兩心差卑徑較甲子即甲辛辛庚和甲辛三率子丁即卑徑卑徑卑徑子丁子丁四率子丑徑率倍子丑矢率子丑丑寅和子丑甲辛庚子丑寅為同式句股形故二率為弦則四率亦為弦甲辛與子丑是也二率為句弦和則四率亦為句弦和卑徑與矢率是也卯丁甲為最卑後實引角若卯丁為半徑即卯壬為實引角之矢即子丁丁壬和也子丑寅子丁壬為同式句股形故有比例一率子丑丑寅和矢率二率倍子丑徑率三率子丁丁壬和實引矢四率倍子丁即卯辰全徑案此款最卑後用本矢最高後則以矢減全徑用其餘下款同有實引度求距心線法款十七一率全徑二率實引矢三率徑率四率矢率
+  hash: sha256:ea22e42b8737599ba50b5bba6fee91bdede6f6d9ccf1a191c436ce5bf2e3252a
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:1805bf80acb1d26459956fcafec59d3bf010ae8dfd3d3cf996fcfb560c3a13d6

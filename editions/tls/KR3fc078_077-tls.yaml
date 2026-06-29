@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/77
+seq: 77
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 如圖甲截爲二段乙截爲三段丙截爲四段丁截爲五段甲上之第二段子丑辰巳積必與乙上第二段卯午未申積同亦與丙上第二段戊己庚辛積同亦與丁上
+  hash: sha256:c6559d7289c9c1940b405a029eae3ebd5d5fa5cb3a6ccd1f1d4e5079714c073e
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:8f4151f2fe1c832713ddd0df8394028b9add7f26282c121449438282b394c3c9

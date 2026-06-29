@@ -1,0 +1,27 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/markers/131
+seq: 131
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fc078_tls_001-p65.s12}
+  - {type: line-break, offset: 0, content: '', id: KX_12_dup48, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 22, content: '', id: KR3fc078_tls_001-p65.s13}
+  - {type: line-break, offset: 22, content: '', id: KX_13_dup49, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 44, content: '', id: KR3fc078_tls_001-p65.s14}
+  - {type: line-break, offset: 44, content: '', id: KX_14_dup43, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 52, content: '', id: KR3fc078_tls_001-p65.s15}
+  - {type: line-break, offset: 52, content: '', id: KX_15_dup40, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 70, content: '', id: KR3fc078_tls_001-p65.s16}
+  - {type: line-break, offset: 70, content: '', id: KX_16_dup42, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 92, content: '', id: KR3fc078_tls_001-p65.s17}
+  - {type: line-break, offset: 92, content: '', id: KX_17_dup42, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: 'tls:seg', offset: 98, content: '', id: KR3fc078_tls_001-p65.s18}
+  - {type: line-break, offset: 98, content: '', id: KX_18_dup43, _xml_error: duplicate-id, _xml_original_id: KX_18}
+  - {type: 'tls:seg', offset: 120, content: '', id: KR3fc078_tls_001-p65.s19}
+  - {type: line-break, offset: 120, content: '', id: KX_19_dup38, _xml_error: duplicate-id, _xml_original_id: KX_19}
+  - {type: 'tls:seg', offset: 134, content: '', id: KR3fc078_tls_001-p65.s20}
+  - {type: line-break, offset: 134, content: '', id: KX_20_dup34, _xml_error: duplicate-id, _xml_original_id: KX_20}
+  - {type: 'tls:seg', offset: 156, content: '', id: KR3fc078_tls_001-p65.s21}
+  - {type: line-break, offset: 156, content: '', id: KX_21_dup35, _xml_error: duplicate-id, _xml_original_id: KX_21}
+  back: []
+hash: sha256:1fa2bb4fdb92f8e094f8bcc3c10a84896c2bcfd2705f63de8d054cafeb4e5077

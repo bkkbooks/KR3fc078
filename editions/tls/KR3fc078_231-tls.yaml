@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/231
+seq: 231
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 寅支垛者寅垛之分支也方垛合二十箇三角一乘垛而成甲垛合二十箇三角二乘垛而成乙垛合二十箇三角三乘垛而成丙垛合二十箇三角四乘垛而成丁垛合二十箇三角五乘垛而成第一垛合二十箇三角六乘垛而成第二垛合二十箇三角七乘垛而成皆一箇自一層起九箇自二層起九箇自三層起一箇自四層起第三垛以下可類推寅支垛有層求積術各垛皆有方一甲廉九乙廉九隅一方以層爲高甲廉以層少一爲高乙廉以層少二爲高隅以層少三爲高
+  hash: sha256:b4bf603832a3f6719670c0e2e29b767f8dc82e2e11b21f4f1a9e43ff41ef16d1
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:ff126056a717dad9b37d6ca79f114586eaa41a6b25f7ec953b32b56cafedfee6

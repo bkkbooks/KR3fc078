@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/718
+seq: 718
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 數較并諸減餘加入原有之方面六七對數較之方面也必爲十二十三對數較中之方及諸偶乘尖錐之倍與六七之對數較等積餘可類推南豐吳嘉善校
+  hash: sha256:30ecac4deb5eb1d4d5a717ef30519db5747aebe2309545b4ae56927c119568c4
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:200c2d8e6406033b2394d87e5a39335609bbdac8fd46765b48dc954fdaf41250

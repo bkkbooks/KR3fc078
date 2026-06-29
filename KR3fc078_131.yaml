@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/131
+seq: 131
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 解曰一乘垛疉元而成二乘垛疉一乘垛而成三乘垛疉二乘垛而成四乘垛疉三乘垛而成五乘垛以上可類推三角垛有高求積術一乘垛置高以高加一乘之為實二為法得積二乘垛置高以高加一乘之又以高加二乘之為實二三相乘為法得積三乘垛置高以高加一乘之又以高加二乘之又以高加三乘之為實二三四連乘筋法得積四乘垛置高以高加一乘之又以高加二乘之又以高加三乘之又以高加四乘之為實二三四五連乘為法得積
+  hash: sha256:062d879379e0160fcbf89d9236e80351b9c1f6fb1f70c41213b57e409fd2d662
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:f8808edcf93f2a4a203886778767ad4e30c860e48d5c441b183f7d526d0184c5

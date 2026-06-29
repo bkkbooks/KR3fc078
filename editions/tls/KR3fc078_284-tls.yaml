@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/284
+seq: 284
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 支垛之法逐垛遞減一層皆從底起自下而上變垛之法逐垛遞喊一層皆從頂起自上而下第一垛卽三角一乘垛第二垛合二箇三角二乘垛而成一箇自一層起一箇自一層起第三垛合三箇三角三乘垛而成一箇自一層起二箇自二層起第四垛合四箇三角四乘垛而成一箇自一層起三箇自二層起第五垛合五筒三角五乘垛而成一箇自一層起四箇自二層起第六垛已下可類推三角變垛有層求積術第二垛以下皆有方有隅方以層爲高隅以層減一爲高
+  hash: sha256:8128a5aeba7dc21626daf23d50e4e797baf2ca20d2c3ff1645049e952b2d6c5f
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:7321733d5e79bc05d54e0adb260b6727f95db374356a02a6bcc60eb3445982cd

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/152
+seq: 152
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 合以一百二十除之寄爲毋便以爲積寄左乃以積一百二十倍之爲同數與左相消得爲開方式第三垛七百二十倍積爲正實七十二爲負方二百二十二爲負甲廉二百五十五爲負乙廉一百三十五爲負丙廉三十三爲負丁廉三爲負隅開五乘方得高草曰立天元一爲高三之加三得以天元乘之得又以天元加一乘之得又以天元加二乘之得又以天元加三乘之得又以天元加四乘之得合以七百二十除之不除寄爲毋便以此爲積寄左乃以積七百二十倍之爲同數與左相消得爲開方式三乘支垛
+  hash: sha256:35cd02056a54b40a3cb353c96b4508a6d9eddff2c63b1d4cfb381d2a9f30cd3c
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:bfef9c1db31939b27e6e204f072575bf69c8830cb1bc6cc2031057eefd766cd7

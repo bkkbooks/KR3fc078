@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/408
+seq: 408
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 而獨省於末後之內外相消也通分消本皆可省算所以遍乘者遍乘則正負全欲初學易明其理也
+  hash: sha256:3f69cb744eb82bb3b480e758a29f4aaa4ff8d6a3e4a7079d97caae39c3624865
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:2f00fc221382007620564961e5d962fcdf054cb63a901d5f56abb58236ce93f7

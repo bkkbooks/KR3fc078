@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/91
+seq: 91
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 如圖任作子卯丑辰兩截線成子寅巳卯及丑寅巳辰兩殘積則子寅殘積之高與丑寅殘積之高之比必同于丑辰截線與子卯截線之比也此尖錐合積無論截爲幾段逐段之積皆可求而最下一段其積不可求故其總積亦不可求如圖截爲三段則甲乙二段其積可求而丙段之積不可求或堆爲四段則子丑寅三段其積可求而卯段之積不可求葢諸段皆以截線爲界截線有盡界故其積
+  hash: sha256:ccac27daa5f1fc178a9a89dd3d8a37c9353f53efddadf570f3d0812490eed5cd
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:94cef96cca2e21df6c275b0e5398ab32d6fa0f80be227655e2174f5d945f2df2

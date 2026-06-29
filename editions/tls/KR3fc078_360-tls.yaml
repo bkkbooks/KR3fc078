@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/360
+seq: 360
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 者正仍爲正負仍爲負相減者正大於負爲正負大於正爲負第二問所得開方式開得四步法曰以商四步乘隅得爲從方與益方相減得以商乘之得減實恰盡布算式
+  hash: sha256:8a05d4bc3a41c2c49f41a8dceacf8c5cdf6dd7f7495d64cfb4fc31d8003880b0
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:10b7599366bb11966b849626c1c3d691ce4c9022baad1bdb96a472135c26942f

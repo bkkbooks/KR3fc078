@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/688
+seq: 688
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附火鋒芒畢露增減鉛子遠近表此表自右而左如火藥一錢鉛子當及五丈三尺火藥一錢一分鉛子當及七丈七尺七寸奇
+  hash: sha256:87a881e0b7bf8a0cf726d11e0b82a73d5d21a10d4a770721e7e49d2fdbc74e19
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:55c1066798d221176a863def037f09c6f7320b79b7a3d14a5e61cc1e11a2ab76

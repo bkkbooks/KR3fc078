@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/341
+seq: 341
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右二圖與古同此後二圖與古異天地人者天地人三元相連乘也餘仿此
+  hash: sha256:85e7943ba2d9e1e79f67f6cf9c774fc680589cbfbc614d114291460c91449615
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:6e01a712358b548aa94c3890cf343fbc186cc76dfc36ab81d943235e4bcab8ab

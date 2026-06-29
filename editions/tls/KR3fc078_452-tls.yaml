@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/452
+seq: 452
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右互隱通分相消圖丑爲倍左行巳爲後得式午爲減餘式未爲減餘式之左一行乘左行所得之式中爲左行之左一行乘減餘式所得之式戌爲右行酉爲左行甲爲內二行乘得之式亥爲外二行乘得之式乙爲開方式也
+  hash: sha256:2e8a6535d7b5360de7f5a548271f48f308e71196bcc3e3b22865e7233f857504
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:a7bda84a1de00afafbe5c51fcf213cc132fa1edc8ddc404b9647fd64613b532b

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/364
+seq: 364
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 乘隅得以加入從方得以續商乘之得以減餘實恰盡布算式數學九章田域篇第一題古池推元所列開方式益積法開得三百六十六寸又四百二十九分寸之四百一十二法曰以初商三百寸乘隅得爲從方以減益方得以初商乘之得以益實得爲續商實乃定續商從以初商乘隅得爲從方出益方減之得卽續商從也乃以續商六十寸乘隅得以加從得以續商乘之得以減實餘爲三商實乃定三商從以次商乘隅得以加從得爲三商從乃以三商六寸乘隅得以加從得以三商乘之得以減實得爲四商實乃定四商從以三商乘隅得以加從
+  hash: sha256:d790fc71a91ac3da8903e9798c11b622270f9ef1e6585bcba11dc32ac3b1c1d7
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:4375e52e517e926875e0af4cc2a26027dcd4f4c8bf22564c3cc4d421432679ac

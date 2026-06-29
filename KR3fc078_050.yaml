@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/50
+seq: 50
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 法得二十個尖錐積于左置弧背真數以約法約之知應用幾個尖錐乃置應用之最下尖錐積以弧背冪乘之以半徑冪除之加入上一層尖錐積再以弧背冪乘之以半徑冪除之加入再上一層尖錐積如此遞乘遞除遞加至加入最上一層以弧背乘之以半徑除之即正切也弧背求正割術以弧背求正矢諸尖錐為第一行如弧背求正切諸尖錐術求之得本術諸尖錐依法求得二十個尖錐積于左
+  hash: sha256:22a0288c2bfc238a3a6bade9916923b40eb6c50cfad1add2db191a88694ed3d5
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:f90048fc4094d84555512453c83619fabce389579591fd315428e831ea86ab36

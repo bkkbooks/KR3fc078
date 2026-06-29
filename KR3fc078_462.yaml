@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/462
+seq: 462
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 乘總差綱紀除之者是另取戊己一段積而縷分之也復以十一乘綱紀除者是取所分之總差又分之為小方也如丑卯以總差前少以減末率前多以加末率為初率纍以別差前少以加初率前多以減初率為每日躔差及先後率乃循積而損益之各為其日定氣消息與盈朒積以總差加減末率者謂以戊己減乙己得乙子諸條積以加乙子得乙己諸條積也纍以別差加減初率者謂以前圖丑卯諸小方纍以加乙子諸條一日得甲條二日得乙條以及三四五六日得丙丁戊己諸條也纍以減乙己諸條一日得子條二日丑條至三四五六日得寅卯辰巳諸條也
+  hash: sha256:c11e1f0a675499abb7bc4881588e8cf7aa2bc67a18b216cf04d839ecc10f81a3
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:b76da30489cf6dedffa499e5bd6c99ca75be8190e2038f6bbabaa0875f3ba5d9

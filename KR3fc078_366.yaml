@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/366
+seq: 366
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 得法大於實乃以實為分子以法加隅得為分母與分子求等得為等數以約分母得四百二十九以約分子得四百一十二布算式又田域篇第二題尖田求積列式開玲瓏翻
+  hash: sha256:72139174318a8e7e4e437cc440dc540e11b7246b452b505ad9edf866c54524a3
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:e2b511dbbccc43a0d6019980f988f2e11e9eda87746a9d5f3470a34bd13d4c54

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/210
+seq: 210
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 以天元乘之得減九得此式正數減負數倍之與五六七連乘積等以天元乘之得又以天元加一乘之得又以天元加二乘之得又以天元加三乘之得爲帶母積寄左乃以三四五六七連乘得二千五百二十以乘積得爲同數與左相消得爲開方式湘鄉曾紀澤校
+  hash: sha256:d333b059bcc8125234faa6db37ac42060be458e930f3ac4102936c51dfc5d4e5
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:73ca8587b873f740bd19a5c7bfd82c72dfd0f04194dd3ad92de5ce2c3dae0f58

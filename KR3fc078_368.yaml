@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/368
+seq: 368
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 初三乘方得八百四十步注曰列初商八百於實上以初商乘隅得為益立廉又以初商乘之得為益平廉以消從平廉得為從平廉以初商乘之得為從方又以初商乘之得為正積大於原實以原實反減之餘為次商實乃定次商廉從數以初商乘隅得以加益立廉得又以初商乘之得為益平廉以從平廉減之得又以初商乘之得為益方以從方減之得為次商益方又以初商乘隅得以加入益立廉得又以初商乘之得以加益平廉得為次商益平廉又以初商乘隅得以加入益立廉得為次商益立廉乃定次商四十步以次商乘隅得以加益立廉得又以次商乘之得以加益平廉得又以
+  hash: sha256:2a42b99dfa3b93949d234184dd047a1a88e33fd748e7aa80c87ba94ada71dc4d
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:d1fe3c24f37afdcede17d20dce9a982ed47632fc55aa9409c3d298a6ae28e75d

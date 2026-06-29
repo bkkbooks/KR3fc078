@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/672
+seq: 672
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 置四十一款諸率數依四十款倍之乘之得左式
+  hash: sha256:ae241f7c70d1728da305c8c6a55ef1015bc815ff79cc4e7df09854daf1b2aa27
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:101a66f77422d165882a9736bdeaea8f3b741eb2e9192956325eb7899ed1055c

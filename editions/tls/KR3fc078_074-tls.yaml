@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/74
+seq: 74
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 丙丁癸一段與辰寅對也四分以上倣此正數無論多少但分作幾分所對之對數皆同如前圖子寅正數三百分爲二分各一百五十則所對者爲甲乙戊己等二段截積分爲三分各一百則所對者爲甲庚壬己等三段截積若命子寅正數爲一千二百分爲二分各六百所對者仍爲甲乙戊己等二段截積分爲三分各四百所對者仍爲甲庚壬己等三段截積也又或命子寅正數爲六分爲二分各三分爲三分各二所對者仍爲甲乙戊己等二段截積及甲庚壬己等三段截積也此尖錐合積無論截爲幾段自最下第二段以上其積皆同
+  hash: sha256:cc366075a530f4e2f163c26a4775bd2bc183047ee635c1101dbac97e7b34fd7d
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:7482e6aab8ae5cba51cadc80bf746db598640557448c8fc3da0306a85b75be97

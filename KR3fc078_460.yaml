@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/460
+seq: 460
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 其差若十六與十七之比故以十六為進綱十七為退紀秋分後用綱除春分後用紀除也但本當以十五除今法既增則其實亦宜增以綱紀相加半之得十六半與十五比若十一與十故其實以十一乘降位乃以綱紀除之則仍如增損十五以除原實也二率相減餘以十一乘之綱紀除為總差又以十一乘總差綱紀除之為別差史志十一俱訛十二甲與乙減得辛丁與戊己等丙與乙減得壬戊壬與己亦等前以十一乘末率綱紀除之是取末率而縷分之也前多者為乙子一段積前少者為乙己一段積本當分為十五今為六者略明意耳今以十一
+  hash: sha256:fc255e57b7659d90e0d426f6936ddb01d5b73c8bfc9adf3151b7019d3cb6e325
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:493c7e8a3a0493ac58e55eacaf3fc8afa0d3b89b23b44e3cf5d38ef0ea2ca76d

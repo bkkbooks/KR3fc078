@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/123
+seq: 123
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 解見第四條下求十之對數法置前求尖錐定積時所設之二段至十段定其積一即十之對數也
+  hash: sha256:bade0116095e43860a1048712b6133cb1c0f5fe589f64ef75f0a0aa0c0430590
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:208898ca53e64bd81b22cc39bf26ea97d98ba4f7718b5b7a7a01c1d08062b3d6

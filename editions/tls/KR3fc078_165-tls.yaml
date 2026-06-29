@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/165
+seq: 165
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 爭曰太垛疊單數而成元垛圜根數而成一乘方垛疊平方而成二乘方垛疊立方而成三乘方垛疊三乘方而成四乘方垛以上可類推又太垛遞减一疊成元垛元垛從頂起遞去一層疊成一乘方垛一乘方垛從頂起遞去一層疊成二乘方垛二乘方垛從頂起遞去一層疊成三乘方垛以上可類推乘方垛有層數求積術太垛層數卽積數元垛以層數爲高以三角一乘垛求積術入之一乘方垛有方一隅一方以層數爲高隅以層數減一爲
+  hash: sha256:9d88a19cb3cd3810e0a4d9b5369c098f4793565107e04216ca89657f36d36f6d
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:14e2600ba0a3545e76669682202863ab9573f7813a4191a8e0ac6902f1a7378a

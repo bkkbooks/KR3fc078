@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/325
+seq: 325
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷中二變三變諸支垛今亦不復演學者自能隅反也
+  hash: sha256:e18048944f7375166cf90f22045f5749a070c9331ae1eeb0b05b62e44e3e5aef
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:55cb7755ba40c7e4139d10a7c992b73881e229248fa08ab0d4345c637ba201ae

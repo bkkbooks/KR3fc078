@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/384
+seq: 384
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 故此黃方用其一使數不繁也平方乘平方而為三乘方平方乘立方而為四乘方者蓋平方者是元之中帶有元母也立方者是平方之中又帶元母也凡帶毋者必本數乘則其母亦乘故平方乘是以元乘二次也立方乘是以元乘三次也三乘方以上可類推矣兩數本各帶股弦和為母相乘而帶股弦和羃為母者蓋兩數相乘兩母亦相乘也與平方相乘之理同也三乘方即平方帶一平方母也負乘正而為負負乘負而為正以正消負之盈也此自然之妙理也如圖左行為帶母黃方右行為帶母二直積以右行八
+  hash: sha256:2a8dfa479e301a3b4e27f863011ca3f85f4a3c2d43cbaf3fed79988cfab79cf6
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:d16a153194c97a9794e97a68cf674aaa3654eb87e1471961346f9d88f596aeb6

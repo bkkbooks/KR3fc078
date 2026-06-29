@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/191
+seq: 191
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二二者一加十一也者一加十一再加十一也二四者一加十一再加十一再加一也一十一十一一四數乃三乘方垛之方廉隅也
+  hash: sha256:489439b5ef10e504e3fc82526d0ddfae8b094858300e6226b37a5089129a282e
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:094f44bdb3a6a229ee9d8941653e3e0284d29b9b377088135461e8e8f081dfa4

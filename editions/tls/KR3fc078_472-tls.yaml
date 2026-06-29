@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/472
+seq: 472
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 海甯李善蘭學遲速法各列朔弦望盈朒經辰所入日增減率增者二字史者奪幷後率而半之減者幷前率而半之八字史志奪爲通率如圖乙爲所入日率增者必前多丙爲前率甲爲後率幷後率而半之得丁戊長方積減者必前少甲爲前率丙爲後率幷前率而半之亦得丁戊長方積必幷少率而半之者以便後用率差求得數皆爲加差也又二率相減爲率差以甲減乙餘己庚辛三角形與戊庚壬辛方積等增者以入變秝日餘減總法餘乘率差總法而一幷率差而半之減者半入餘乘率差亦總法而一皆加通率以乘入餘總法除爲經辰變率增減率逐日多少不同增者必漸而少減者必漸而多
+  hash: sha256:d614cd70cc0312dabcd4530cb78d0bb038fe78af4261c1ccbf44dab47687a34f
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:dddfb0e7ffd5d350955bea45ddc1178a1a005a6ebd481a00f6a37e3c83aec278

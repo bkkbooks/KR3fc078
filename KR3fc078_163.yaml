@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/163
+seq: 163
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 海寧李善蘭學
+  hash: sha256:4c97c887213ed61b659f99741499b8d9d57bc3caba9ffcf0f90aead34a95621c
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:81e46eb4af253687191280a325a163fe03136b1e353040330292c7f4004ecaa0

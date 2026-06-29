@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/784
+seq: 784
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 所作線之半徑垂線與割線減餘等亦為小分因割線上兩三角相似皆有兩邊相等也凡理分中末線以圜內六邊形之一邊即半徑為大分則必以十邊形之一邊為小分十三卷九題故垂線為十邊形之一邊凡圓內五邊形一邊之正方等于六邊形十邊形各一邊之正方和十三卷十題今以半徑為股垂線為句而末作線為其弦則必等于五邊形之一邊矣長沙丁取忠校
+  hash: sha256:9e6e5145acd3f420fd7a205c2ffeab5c54ba88c4ff16977c4a17b805b7a0fb69
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:84725c20712c9849b25d97a91735f5245d68fd42b46308ef9998a92aa396df3f

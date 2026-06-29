@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/129
+seq: 129
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右表向左斜行而下各乘垛每層之積也向右斜行而下各層遞增之數也欲知某乘垛每層之積視乘數層數一行相交之格即是如欲知五乘垛七層之積視五乘垛行與七層行相交之格為四百六十二即其積也三角垛圖
+  hash: sha256:d89bbc3ce4e229fe31ce45281ba8b7ac5f172ac9451bbdbc4efd1fb9c8470580
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:201e3e8650775edd336f58f0149843e205110d6cea583e95151a479bc49f8be2

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/32
+seq: 32
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 此遞加二數以除之可盡得無窮諸尖錐積依法求得二十個尖錐積于左
+  hash: sha256:19d3c4439c3c09b9e8982d794d8ec0b423a4e3fb8241a0829ddfc98b6945f3cc
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:ac02bfc20b038a4cb8c61af5c3e5955cab82d048a6896bd387448b96acf6814c

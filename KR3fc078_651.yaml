@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/651
+seq: 651
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 角仍等積甲庚丁平引面積乃庚丁等無數細三角相積而成即庚壬等無數細三角相積而成故庚壬為甲庚丁平引面積之微分準十四款長徑甲乙與倍兩心差丙丁比若矢甲子與高徑較壬寅比故壬寅即高徑較庚寅與甲丁等即高徑是庚壬與距心線等故距心線之級數為平引面積之微分有距心線級數求平引面積款三十四命借積度為弧半徑為徑兩心差為差正矢之級數列如左
+  hash: sha256:67a00e4c43252694675ea2f18a8c1aff2ee3df4945e3a89c116c541be3cab70c
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:9cdbff535b6f1c74c6fb7befd51f4a5cb1a025025b51b9bbbcf5ac7a4dc134e4

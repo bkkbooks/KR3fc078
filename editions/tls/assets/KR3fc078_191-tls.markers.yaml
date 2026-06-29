@@ -1,0 +1,14 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/markers/191
+seq: 191
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fc078_tls_001-p97.s12}
+  - {type: line-break, offset: 0, content: '', id: KX_12_dup71, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: punctuation, offset: 8, content: □, id: KR3fc078_tls_191-bkkpn1}
+  - {type: 'tls:seg', offset: 22, content: '', id: KR3fc078_tls_001-p97.s13}
+  - {type: line-break, offset: 22, content: '', id: KX_13_dup72, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 43, content: '', id: KR3fc078_tls_001-p97.s14}
+  - {type: line-break, offset: 43, content: '', id: KX_14_dup62, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  back: []
+hash: sha256:0e066f001228d2c4d800fe7cc7d057e11f59e1f8403f727654fcebb86d552c6d

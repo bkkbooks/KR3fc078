@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/625
+seq: 625
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 案此款最高後用本矢最卑後則以矢減全徑用其餘下款同有實引度求距心線法款二十一率全徑二率實引矢三率徑率四率矢率以矢率加高徑得和率一率和率壬丁二率高徑酉丁三率高徑酉丁四率距心線甲丁解曰矢率與高徑比若高徑較與距心線比今高徑較不可得而高徑者高徑較與距心線之和也故亦以矢率加高徑用其和為一率高徑為二率而以距心線高徑較之和為三率則四率必得距心線矣無錫華蘅芳校
+  hash: sha256:b895f449e9a1ab3a650283b57d8a1e128b1fa6b5eb378e0f91d8bc96e3e37d51
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:bdedb5c53dc7c105a4cff7060258b828650e000db3427ebb10fbab6993f28176

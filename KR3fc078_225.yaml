@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/225
+seq: 225
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 副加五得相乘得以乘前草四數得仍為四數以天元減四得副加四得相乘得以乘前草四數得為五數置三數三十六之得于上並二四兩數而十六之得以加上又併入一五兩數得為三十六萬二千八百八十段其積寄左乃置積以乘之得為同數與左相消得為開方式子支垛子支垛者子垛之分支也其各垛俱與一乘支垛同丑支垛丑跺之分支也其各垛俱與二乘方支垛同二乘方支之第二垛丑支之第一垛也餘垛次第依此而定
+  hash: sha256:965160358be92d91ef9c74597d94b7ae5573e9969330e83a86bcb4f9c45741df
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:a82f2ad1c8970a7b131b5c950b14c94e42ff0fc47b9424635d349c1b9bf9dcf5

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/562
+seq: 562
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 餘切對數一七三四一八八九第一對數較一七七二五六八二七七第二對數較一四六八三七七八第三對數較一一七五八八六三四第四對數較六四五七六九三七二一六第五對數較二九四二一一五六九一一月離最大兩心差對數八八二四六五八二六七四最小兩心差對數八六三六六七九二五一四兩心差半較對數八六九三五三五四四五第一對數較一八七九七九一六第二對數較一四六八五五七四八六六八第三對數較九三九七九四八七江甯汪士鐸校
+  hash: sha256:d3a3671acf7652ac9c6fa71e7a28e937802ab1c3d8ada5ff6d7af66e890ecfbf
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:5e3f0aec801bdc7c5c4a8d3f18093e93df6044d5a8248818d7953e67e2c48f59

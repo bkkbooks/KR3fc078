@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/428
+seq: 428
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右後得式圖丑為三消式己為四消式午為遍乘後降位之式未為後得式也乃以前後兩式齊右直减得與前式列為左右義曰前後式行數未齊故消去一行乃並列也然或先並列消去一行後重列之亦可不拘也以右式右行遍乘左式得以左式右行遍乘右式得左右相減得為左行其兩式之左一行同為不須乘便道相減得為右行乃以左右行並列之內二行相乘得外二行相乘得內外相消得開平方得五步
+  hash: sha256:ade5b405cb4a2ddb07c442326251302e492c678040746f83938b46541983538f
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:efeae27303ef7070d2201bfbb6c05ffb2f08e264c650b80f5f7e3019b7ce252f

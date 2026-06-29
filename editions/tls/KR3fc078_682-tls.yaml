@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/682
+seq: 682
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第九欵凡地在地平最遠界之內則以正弦爲地距礟之線正弦分半周爲二弧二弧之通弦爲礟軸之二方向如圖甲乙丙丁平圓以最遠界爲半徑設有地距礟如戊己則自己點與垂徑平行作辛癸線次作庚辛壬癸二正弦俱與戊己等次作辛丁癸丁二通弦卽礟軸之二方向也第十欵斜面與平垂二線成句股形則平地最遠界與斜面最遠界比若股弦和或較與弦比而股弦交角之通弦或減半周餘度之通弦卽礟軸方向也如圖角亢斜面與地平線角氐垂線亢氐成句股形其
+  hash: sha256:6a36310c0abed2d559e0f813d419d394d724d886acd23061e2c3ecb98db1814b
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:a8fc65217f9cdb27731ffb67426d1c12a32365390a927e9e5a5f6eb25692deda

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/445
+seq: 445
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 辛爲倍三消式戊爲次消式壬爲四消式也前得式圖癸爲倍物元之式戊爲次消式子爲前得式丑爲前得式易位之式因此式只二行故便爲左行也
+  hash: sha256:1184e204d2dc722d02eda6d2a7420559955ffe1fab740703b471003243d3ca37
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:4e4c73a756e595315127b5528d6a84c8013328f231cb878a05f868cda6b067bd

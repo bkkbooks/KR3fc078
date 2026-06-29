@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/566
+seq: 566
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 小半徑丁心也正弧三角任取一角以其正弦為兩心差餘弦為小半徑對角之邊為半較角則夾角之小邊即借積度若有鈍角則大邊即借積度江寧汪士鐸校
+  hash: sha256:10bc831c89702fa2a754709adade5e4d6eed182736c0ee00efcd27d98a00e320
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:469414c63fb60a07ea71dca9088c07296e365f158d264b589e76665a52de8e64

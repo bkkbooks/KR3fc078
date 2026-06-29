@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/577
+seq: 577
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 平引度化弧背眞數依右式求得正負各級并諸正級減諸負級化爲度卽借積度
+  hash: sha256:5c74ead819e521765711917a88ae54c109f5c23af8ea6f490d0d9299c8bc5529
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:fef4fba8a3cc36f8364921e2b94e572191c071b201b1a029fcdc2e2079e70a09

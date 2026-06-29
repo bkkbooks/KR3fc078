@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/362
+seq: 362
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第三問所得開方式開得五步法曰以商五步乘隅得為從方出益方減之得以商乘之得減實恰盡布算式第四問所得開方式開得十四步法曰初商一十步以乘隅得為從方以益方減之除以初商乘之得以減實餘為續商實乃定續商從數以初商乘隅得以併入從方得為續商從方乃以續商四步
+  hash: sha256:04ad9bf7108b3a64bf3d56ea64a82f1c6431abee9534db804da19ae2e3ec1e3c
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:344c622dc75e759ce11a798a3abbb896aba11fefed2c9752a99d34f1f57740e5

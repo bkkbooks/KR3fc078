@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/107
+seq: 107
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 既得二十尖錐定積便可依此造表今取正數自一至十逐一求其對數以為例餘可類推也一之對數不可求故借為對數解曰一之對數即尖錐合積中之最下一段其數無盡不可求故命為也求二之對數法置尖錐定積表最下一層二一七一四七二以二除之得一八五七三六加入第二層得三三七一四九六又以二除之得一六分五七四八加入第三層得四九八四九五又以二除之得二四九二四七加入第四層得四六三九二又以二除之得二三一
+  hash: sha256:143d167b841112484f6ab6b5ca5be38049eff7a915dbde5df289beca66179b5b
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:340e5b95380e296935b4e57da1b9693db3b3d6d1e47a149031d3e6d7f3a460e9

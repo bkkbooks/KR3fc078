@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/727
+seq: 727
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 爲四式攷四式左邊三級之毋數爲二三相乘四級之毋數爲二三四連乘然則五級必爲二三四五連乘六級必爲二三四五六連乘其理已顯無庸再求右邊各毋之係數消盡其總數必與下天等乃左右各加一即得對數求眞數之級教列如左今有橢圜最卑後實引平圜上借積度求平引之級數問平引求借積度之級數若何
+  hash: sha256:b39d50d8d8fe0b6a715561116d43c823ba9144dee7b90b15ae069d64bf31366b
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:37db9b535cefec3f33c31c8ab0951348e55d3e42a34cb7fe090e2185608635bb

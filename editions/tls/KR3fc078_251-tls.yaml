@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/251
+seq: 251
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卯支垛如三角垛表一七者一加十六也五三者十七加三十六也六九者五三加十六也七者六九加一也一十六三十六十六一五數者卯垛之方廉隅也卯支垛圖
+  hash: sha256:b01382cd57e2e811812f17c2f81b94146b7f6edcc280b16bb323c45784aa6fd5
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:0585e6a62970921b4f1664f8b0f102960ffaaf93d08dd7d9f9460f05c975a1b7

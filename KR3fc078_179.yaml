@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/179
+seq: 179
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三乘方支垛者二乘方垛之分支也方垛合六箇三角一乘垛而成甲垛合六箇三角二乘垛而成第一垛合六箇三角三乘垛而成第二跺合六箇三角四乘垛而成第三垛合六箇三角五乘垛而成皆一箇自一層起四箇自二層起一箇自三層起第四垛以下可類推
+  hash: sha256:2cf79e61b7532a49fbad6b28b6b4edfd1d4aaffebc8d8af8fc490bb014dee3e8
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:b30893a1b7e7a65c54ce6933976318ff60a6c44a88458695b2ccf840827cdf18

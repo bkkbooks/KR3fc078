@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/710
+seq: 710
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 四乘尖錐
+  hash: sha256:a5c7debac034fa0dced7898bffced825c069e71f8e8ef56f5fe01297b562a1ce
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:2f5613a6bb0c8cb4fcd13794667d61b657564480e38137233bb11bc16d654d0a

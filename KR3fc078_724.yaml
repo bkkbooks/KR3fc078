@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/724
+seq: 724
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 考四式左邊二級以下母數皆與原式同三級子之係數為九乃三之平方積也四級子之係數二百二十五即九乘二十五乃三之平方積乘五之平方積也然則五級必再以七之平方積乘之六級必再以九之平方積乘之其理己顯不必更推即定正弦求弧背之級數如下今有真數求對數訥白爾對數之級數問對數求真數之級數若何真考此級數之數各母若無二求三等係數則對原其限即無窮級之總數式數為下天乃以之原式左右各級自乘得左式數
+  hash: sha256:d1bcf14889d7514de71ea02f2937fee6c8f159bda505c9089666ff92579b7c31
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:d859481cc8c66eb2b5deeafc98c7c0eaffdcfe4e92603c36cfc9bc470b501140

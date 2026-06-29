@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/424
+seq: 424
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 庚為初消式癸為次消式子為三消式丑為三消式降位之式此異名相減也
+  hash: sha256:2221b49a88eafb820b238de99dd6e82e48359d468d345f751b04c9caf44d9001
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:b898eaca7018afd6d5d24e618df6d631d357f63e488266cfc1afeb2ac666b5c6

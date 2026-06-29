@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/155
+seq: 155
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三乘支垛者三角三乘垛之分支也三乘支垛有高求積術方垛四倍高減二以高乘之爲實二爲法得積甲垛四倍高減一以高乘之又以高加一乘之爲實二三
+  hash: sha256:60bbbf407a841f8fcbd2b5cddb6f858a2213a055e19be53956a85f6981d52050
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:c9bc89e0b7502f713694b8997e50ba89cece081930f9f3eecf61a78d6fea33a9

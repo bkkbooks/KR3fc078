@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/294
+seq: 294
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三角再變垛各格三角再變垛圖
+  hash: sha256:d822e26e7e35646a674bf3fa888ff5b2bb23bd31f50563c6fb294c7eb9ba6f83
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:18a469358e68140922ad8f5ff7455dd1ef0c2aab3c991c797d4bb3ebecdab1f0

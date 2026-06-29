@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/587
+seq: 587
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右二層有第三行上下二數相乘後復用前法求之如三四加一得三五九三一加三五得九六六又如五二加四得五六再以四乘之得二二四二一二八加二二四得二三五二再以四乘之得九四八餘仿此有第四行以下可類推橢圜新術無錫徐壽校
+  hash: sha256:1d334157c60bc2dd05fa871de90d396826c61897772bdaf07a471564a97e0871
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:bd78f530a9b4cb1decd03698648ac5d308c2739c28f2dfe47f74759bee79847b

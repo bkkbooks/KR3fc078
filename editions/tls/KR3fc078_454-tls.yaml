@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/454
+seq: 454
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 湘鄉曾紀鴻較
+  hash: sha256:f525f90c9403ad5ef027c2ebc3e5bf7db9d5a5c7d7ce7038c731cf06c203241b
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:8c03232cf4e2bc56a4b6548227a45a42faacd14d938887a9e4c47bba3429a839

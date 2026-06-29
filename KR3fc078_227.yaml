@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/227
+seq: 227
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 寅支垛者一加九又加扎也者一加九又加九又加一也一九九一四數乃寅垛之方廉隅也寅支垛圖
+  hash: sha256:99930f88536e33a4c73c2fc82634b9e93dcf1aa51d1012126b36cbe76938607b
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:f119de2d36f56cf35e341788af6aeb2f089c0de3618a867897dcca76dab94556

@@ -1,0 +1,47 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/markers/64
+seq: 64
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fc078_tls_001-p32.s1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup20, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: 'tls:seg', offset: 16, content: '', id: KR3fc078_tls_001-p32.s2}
+  - {type: line-break, offset: 16, content: '', id: KX_2_dup22, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: 'tls:seg', offset: 23, content: '', id: KR3fc078_tls_001-p32.s3}
+  - {type: line-break, offset: 23, content: '', id: KX_3_dup22, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: 'tls:seg', offset: 45, content: '', id: KR3fc078_tls_001-p32.s4}
+  - {type: line-break, offset: 45, content: '', id: KX_4_dup26, _xml_error: duplicate-id, _xml_original_id: KX_4}
+  - {type: 'tls:seg', offset: 67, content: '', id: KR3fc078_tls_001-p32.s5}
+  - {type: line-break, offset: 67, content: '', id: KX_5_dup25, _xml_error: duplicate-id, _xml_original_id: KX_5}
+  - {type: 'tls:seg', offset: 89, content: '', id: KR3fc078_tls_001-p32.s6}
+  - {type: line-break, offset: 89, content: '', id: KX_6_dup25, _xml_error: duplicate-id, _xml_original_id: KX_6}
+  - {type: 'tls:seg', offset: 100, content: '', id: KR3fc078_tls_001-p32.s7}
+  - {type: line-break, offset: 100, content: '', id: KX_7_dup26, _xml_error: duplicate-id, _xml_original_id: KX_7}
+  - {type: 'tls:seg', offset: 107, content: '', id: KR3fc078_tls_001-p32.s8}
+  - {type: line-break, offset: 107, content: '', id: KX_8_dup25, _xml_error: duplicate-id, _xml_original_id: KX_8}
+  - {type: 'tls:seg', offset: 129, content: '', id: KR3fc078_tls_001-p32.s9}
+  - {type: line-break, offset: 129, content: '', id: KX_9_dup23, _xml_error: duplicate-id, _xml_original_id: KX_9}
+  - {type: 'tls:seg', offset: 151, content: '', id: KR3fc078_tls_001-p32.s10}
+  - {type: line-break, offset: 151, content: '', id: KX_10_dup25, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 173, content: '', id: KR3fc078_tls_001-p32.s12}
+  - {type: line-break, offset: 173, content: '', id: KX_12_dup24, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 195, content: '', id: KR3fc078_tls_001-p32.s13}
+  - {type: line-break, offset: 195, content: '', id: KX_13_dup25, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 208, content: '', id: KR3fc078_tls_001-p32.s14}
+  - {type: line-break, offset: 208, content: '', id: KX_14_dup21, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 229, content: '', id: KR3fc078_tls_001-p32.s15}
+  - {type: line-break, offset: 229, content: '', id: KX_15_dup20, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 250, content: '', id: KR3fc078_tls_001-p32.s16}
+  - {type: line-break, offset: 250, content: '', id: KX_16_dup20, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 271, content: '', id: KR3fc078_tls_001-p32.s17}
+  - {type: line-break, offset: 271, content: '', id: KX_17_dup20, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: 'tls:seg', offset: 292, content: '', id: KR3fc078_tls_001-p32.s18}
+  - {type: line-break, offset: 292, content: '', id: KX_18_dup20, _xml_error: duplicate-id, _xml_original_id: KX_18}
+  - {type: 'tls:seg', offset: 294, content: '', id: KR3fc078_tls_001-p32.s19}
+  - {type: line-break, offset: 294, content: '', id: KX_19_dup18, _xml_error: duplicate-id, _xml_original_id: KX_19}
+  - {type: 'tls:seg', offset: 300, content: '', id: KR3fc078_tls_001-p32.s20}
+  - {type: line-break, offset: 300, content: '', id: KX_20_dup15, _xml_error: duplicate-id, _xml_original_id: KX_20}
+  - {type: 'tls:seg', offset: 322, content: '', id: KR3fc078_tls_001-p32.s21}
+  - {type: line-break, offset: 322, content: '', id: KX_21_dup15, _xml_error: duplicate-id, _xml_original_id: KX_21}
+  back: []
+hash: sha256:8d32327e565940ca02726e50acc0b7b2c7aab816b30764e9f685a4cce13feb85

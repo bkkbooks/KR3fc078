@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/674
+seq: 674
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 有實引度求平引度之級數卽可推平引度求實引度之級數款四十四法詳級數回求無錫華蘅芳校
+  hash: sha256:0bfb7d05da10034831e31a8782f1580ff05c5343b179db52b7244f135a82995d
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:4c1b86ee9ec6a1f7738d29896a6ce1a084b7ffe15b56c12d7ce53339d62e9e4f

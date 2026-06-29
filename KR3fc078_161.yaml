@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc078/tls/v1/juan/161
+seq: 161
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又以天元加三乘之得又以天元加四乘之得為七百二十段積寄左乃以積七百二十之為同數與左相沙得為開方式湘鄉會紀澤校
+  hash: sha256:602203ee4440cdb64a93ee35c306124cfe444e7c62de6719c75b44e61b14af5c
+metadata:
+  title: 則古昔齋算學十三種
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc078.xml
+hash: sha256:975efd015b656495cfbb1084f062c25fb1282637805559ce723024b0cb6350a4

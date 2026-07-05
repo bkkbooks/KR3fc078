@@ -14,7 +14,6 @@ markers:
   - {type: punctuation, offset: 37, content: ○, id: KR3fc078_tls_119-bkkpn5}
   - {type: 'tls:seg', offset: 37, content: '', id: KR3fc078_tls_001-p59.s3}
   - {type: line-break, offset: 37, content: '', id: KX_3_dup43, _xml_error: duplicate-id, _xml_original_id: KX_3}
-  - {type: substitution, offset: 44, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: punctuation, offset: 54, content: ○, id: KR3fc078_tls_119-bkkpn6}
   - {type: punctuation, offset: 54, content: ○, id: KR3fc078_tls_119-bkkpn7}
   - {type: punctuation, offset: 54, content: ○, id: KR3fc078_tls_119-bkkpn8}
@@ -72,7 +71,6 @@ markers:
   - {type: line-break, offset: 235, content: '', id: KX_15_dup39, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: punctuation, offset: 238, content: ○, id: KR3fc078_tls_119-bkkpn39}
   - {type: punctuation, offset: 238, content: ○, id: KR3fc078_tls_119-bkkpn40}
-  - {type: substitution, offset: 245, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
   - {type: 'tls:seg', offset: 254, content: '', id: KR3fc078_tls_001-p59.s16}
   - {type: line-break, offset: 254, content: '', id: KX_16_dup41, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: punctuation, offset: 260, content: ○, id: KR3fc078_tls_119-bkkpn41}
@@ -81,6 +79,5 @@ markers:
   - {type: 'tls:seg', offset: 272, content: '', id: KR3fc078_tls_001-p59.s17}
   - {type: line-break, offset: 272, content: '', id: KX_17_dup41, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: punctuation, offset: 274, content: ○, id: KR3fc078_tls_119-bkkpn44}
-  - {type: substitution, offset: 275, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   back: []
-hash: sha256:130b4b17810ff5944bf87fd6641ee28e6806232749defe03729c40e8eb9b2804
+hash: sha256:01e2703a4b2e661fd00fe467f1e123d69ce9d2b44afa206cfa34bf6b77ad7872

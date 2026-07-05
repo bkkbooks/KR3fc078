@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 庚為初消式癸為次消式子為三消式丑為三消式降位之式此異名相減也
-  hash: sha256:2221b49a88eafb820b238de99dd6e82e48359d468d345f751b04c9caf44d9001
+  text: 庚爲初消式癸爲次消式子爲三消式丑爲三消式降位之式此異名相減也
+  hash: sha256:997a6a0ff48035854412bcff3d772e69e24a86d7266ed56014e753de9573b9ec
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:b898eaca7018afd6d5d24e618df6d631d357f63e488266cfc1afeb2ac666b5c6
+hash: sha256:c94217977026683800ffdd8cf2c70d2c06e383e66c320ff0e2f526c218fdec88

@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 海寧李善蘭學凡算術用級數推者有以此推彼之級數則可求以彼推此之級數設數題如法演之為一切級數互求之準繩今有弧背求正弦之級數問正弦求弧背之級數若何
-  hash: sha256:8ebe54b4aec4e8b397cae2d97c912b2bbe638d0e916b3657f6759f0ad798f6e9
+  text: 海甯李善蘭學凡算術用級數推者有以此推彼之級數則可求以彼推此之級數設數題如法演之爲一切級數互求之準繩今有弧背求正弦之級數問正弦求弧背之級數若何
+  hash: sha256:f36d8175ab4d53eadf126d91c697decb867ef0d22374dfeb17e73b24bab19b6c
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:5c0b12f198e66580ed99ab40d5ff2beb6dd96cd5e43df998fe05266c172f60e7
+hash: sha256:a1c204dfba4492f246b354b4b7d32a42b90fdb0e7643bd8aadb5b09b6828cea5

@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 平引度化弧背眞數依右式求得正負各級并諸正級減諸負級化爲度卽借積度
-  hash: sha256:5c74ead819e521765711917a88ae54c109f5c23af8ea6f490d0d9299c8bc5529
+  text: 平引度化弧背真數依右式求得正負各級并諸正級減諸負級化為度即借積度
+  hash: sha256:5aa091fd43b9423c1d446ff01b3ebc484ed220f4ee2f4c3eb82a3c51b9be5b6b
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:fef4fba8a3cc36f8364921e2b94e572191c071b201b1a029fcdc2e2079e70a09
+hash: sha256:c5e93ad36a17a968e5208e858760adc3f1ffcb2c11aeb90e3838a99f50f1b92f

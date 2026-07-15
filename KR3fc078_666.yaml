@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 有實引度距心線之級數求平引度款四十置三十八款諸率數第一率不變第二率二倍之第三率三倍之第四率四倍之順是以下皆如是倍之倍畢以一率統乘之得數卽距心線級數自乘積也列式如左
-  hash: sha256:6d0c1dfe64b77df8fdb5965e8a87bdf4d5e597b61750b8a04b60ca714ac76508
+  text: 有實引度距心線之級數求平引度款四十置三十八款諸率數第一率不變第二率二倍之第三率三倍之第四率四倍之順是以下皆如是倍之倍畢以一率統乘之得數即距心線級數自乘積也列式如左
+  hash: sha256:7cacc20b8c5ddac8f0fa612a90870bfa0c6ba9303600de70208636497336ff0b
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:9c213ce46607f727b20d295a4fa7d48bf190a3dfed4098cb7baefab38eaf5faa
+hash: sha256:b0c6e2a1b980f5445e74fc2119ac0cb1df55cd0d924260498a7d1db13c61c97e

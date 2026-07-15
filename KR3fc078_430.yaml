@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 右互隱通分消總圖也卯爲前得式未爲後得式申爲齊右相減所得式無論相乘相減相消得數後必降位也酉爲右式卽卯右
-  hash: sha256:e4d9b3922ad576cce6211d346434feb9769f8e48537139f0e1b5a7f8be452066
+  text: 右互隱通分消總圖也卯為前得式未為後得式申為齊右相減所得式無論相乘相減相消得數後必降位也酉為右式即卯右
+  hash: sha256:6dfdd30868e348db6b371e6f97d93546e175591b11ee6b49163226f2f0ec04ac
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:adb2b216933bca33f10a127901583525c77a112597e44dce0afa713d5f2072b1
+hash: sha256:4da6c503c4ad723399500121d8bf46df004ef434065109c71ccbc6257e20275b

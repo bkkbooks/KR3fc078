@@ -17,5 +17,6 @@ markers:
   - {type: punctuation, offset: 32, content: 〇, id: KR3fc078_tls_123-bkkpn6}
   - {type: punctuation, offset: 32, content: 〇, id: KR3fc078_tls_123-bkkpn7}
   - {type: punctuation, offset: 32, content: 〇, id: KR3fc078_tls_123-bkkpn8}
+  - {type: substitution, offset: 32, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19475}}
   back: []
-hash: sha256:04395fd67f5d0856c1399914bcb92a1a9409cc474b150a4ac6661bb1acca9ec7
+hash: sha256:f190c8013681e3e46828f029302e6befee93b5d5d1555aca3dac21eb903825d8

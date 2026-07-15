@@ -6,10 +6,13 @@ markers:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fc078_tls_001-p188.s1}
   - {type: line-break, offset: 0, content: '', id: KX_1_dup134, _xml_error: duplicate-id, _xml_original_id: KX_1}
   - {type: punctuation, offset: 1, content: □, id: KR3fc078_tls_366-bkkpn1}
+  - {type: substitution, offset: 8, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 16, content: □, id: KR3fc078_tls_366-bkkpn2}
+  - {type: substitution, offset: 16, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 19, content: '', id: KR3fc078_tls_001-p188.s2}
   - {type: line-break, offset: 19, content: '', id: KX_2_dup138, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: punctuation, offset: 25, content: □, id: KR3fc078_tls_366-bkkpn3}
+  - {type: substitution, offset: 25, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 39, content: '', id: KR3fc078_tls_001-p188.s3}
   - {type: line-break, offset: 39, content: '', id: KX_3_dup132, _xml_error: duplicate-id, _xml_original_id: KX_3}
   - {type: 'tls:seg', offset: 48, content: '', id: KR3fc078_tls_001-p188.s4}
@@ -17,4 +20,4 @@ markers:
   - {type: 'tls:seg', offset: 51, content: '', id: KR3fc078_tls_001-p188.s22}
   - {type: line-break, offset: 51, content: '', id: KX_22_dup15, _xml_error: duplicate-id, _xml_original_id: KX_22}
   back: []
-hash: sha256:12ed8a2a7424c5babaa3d9bd2418b24af5584dc1b2aaefeaed7788773ef19c38
+hash: sha256:7e9310d059024df72d1a4b0f2cbeb0d4046ff25d99e8f294603e9e2b35374fce

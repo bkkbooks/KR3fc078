@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 右三乘垛卽地之小級也右五乘垛頂格六乘垛十倍之低一格並列併之卽地之小級也
-  hash: sha256:0df640325d413cfc945e72403dff772da12a568fb8c99157307d420c43036c6f
+  text: 右三乘垛即地之小級也右五乘垛頂格六乘垛十倍之低一格並列併之即地之小級也
+  hash: sha256:b11ea5195e4c0972c02b5552d4d50722c06ad94fbe358dd68131c48650c7711f
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:0a528ea32c08def6f173b7d2e5e29dd70715782aca3a220f67cb287535a1f2fd
+hash: sha256:002a93e8c88a6dcd2c687d75e3ac52039bb118335ccce98884af1a4f66f92fbc

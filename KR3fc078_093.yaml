@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 可求丙卯二段以底爲界底無盡界故其積不可求總積必連最下一段故亦不可求也南滙賈步緯校
-  hash: sha256:cc77ca948ce22b4957d295d30be079471e02b8c60006884b2576d0c32733b84a
+  text: 可求丙卯二段以底為界底無盡界故其積不可求總積必連最下一段故亦不可求也南滙賈步緯校
+  hash: sha256:a5de8f2bda4493d49655272d41276340f578133b8ae1e467288bce1aff945550
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:3014ac146238d15eb47d7bb3f738bf22b0b19a844727299410e84a51b566fd94
+hash: sha256:c1f107261232de867548cccc3350c607530f3b272e5f8d37cd7f575e0dc3ae5b

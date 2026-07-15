@@ -5,6 +5,9 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fc078_tls_001-p2.s1}
   - {type: line-break, offset: 0, content: '', id: KX_1}
+  - {type: substitution, offset: 8, original: 塾, replacement: 孰, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20187}}
+  - {type: substitution, offset: 17, original: 閱, replacement: 閲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20841}}
+  - {type: substitution, offset: 20, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 22, content: '', id: KR3fc078_tls_001-p2.s2}
   - {type: line-break, offset: 22, content: '', id: KX_2}
   - {type: 'tls:seg', offset: 44, content: '', id: KR3fc078_tls_001-p2.s3}
@@ -15,20 +18,25 @@ markers:
   - {type: line-break, offset: 88, content: '', id: KX_5}
   - {type: 'tls:seg', offset: 110, content: '', id: KR3fc078_tls_001-p2.s6}
   - {type: line-break, offset: 110, content: '', id: KX_6}
+  - {type: substitution, offset: 120, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: 'tls:seg', offset: 132, content: '', id: KR3fc078_tls_001-p2.s7}
   - {type: line-break, offset: 132, content: '', id: KX_7}
   - {type: 'tls:seg', offset: 154, content: '', id: KR3fc078_tls_001-p2.s8}
   - {type: line-break, offset: 154, content: '', id: KX_8}
   - {type: 'tls:seg', offset: 176, content: '', id: KR3fc078_tls_001-p2.s9}
   - {type: line-break, offset: 176, content: '', id: KX_9}
+  - {type: substitution, offset: 187, original: 閱, replacement: 閲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20841}}
   - {type: 'tls:seg', offset: 198, content: '', id: KR3fc078_tls_001-p2.s10}
   - {type: line-break, offset: 198, content: '', id: KX_10}
+  - {type: substitution, offset: 217, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
   - {type: 'tls:seg', offset: 220, content: '', id: KR3fc078_tls_001-p2.s12}
   - {type: line-break, offset: 220, content: '', id: KX_12}
   - {type: 'tls:seg', offset: 242, content: '', id: KR3fc078_tls_001-p2.s13}
   - {type: line-break, offset: 242, content: '', id: KX_13}
   - {type: 'tls:seg', offset: 264, content: '', id: KR3fc078_tls_001-p2.s14}
   - {type: line-break, offset: 264, content: '', id: KX_14}
+  - {type: substitution, offset: 265, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
+  - {type: substitution, offset: 278, original: 囘, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20167}}
   - {type: 'tls:seg', offset: 286, content: '', id: KR3fc078_tls_001-p2.s15}
   - {type: line-break, offset: 286, content: '', id: KX_15}
   - {type: 'tls:seg', offset: 308, content: '', id: KR3fc078_tls_001-p2.s16}
@@ -38,4 +46,4 @@ markers:
   - {type: 'tls:seg', offset: 352, content: '', id: KR3fc078_tls_001-p2.s18}
   - {type: line-break, offset: 352, content: '', id: KX_18}
   back: []
-hash: sha256:8d212035156911e0dc51aad1cdb01519acc3f924b0997364272f6e5ec7bdfd95
+hash: sha256:f4a1e21e04b49fcb48afb53651db8adf9ddb1a3162ecd1fed6b06b035d898748

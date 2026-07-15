@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 右七乘垛頂格八乘垛五十六乘之低一格九乘垛二百八十乘之再低一格並列併之卽地之小級也垛積全表載垛積比類兹僅列一至九乘垛以釋細草也附蟬聯垛積表法列諸一爲甲行次列諸平方數爲乙一行降二格復列
-  hash: sha256:77fb29816d10cbae3e6406763219fdc614b4752852bcc884765f8015e2c66761
+  text: 右七乘垛頂格八乘垛五十六乘之低一格九乘垛二百八十乘之再低一格並列併之即地之小級也垛積全表載垛積比類兹僅列一至九乘垛以釋細草也附蟬聯垛積表法列諸一為甲行次列諸平方數為乙一行降二格復列
+  hash: sha256:3f7148dfce7ff8fdf9ca37076625084e8c3aff4b37cbd38720b37825e18ed0ae
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:a683a9106fc3a8f151d23ba7788af041abd77f8b11cfa5a1420e08749211cc61
+hash: sha256:cc6c9a58c1fa61d7ab01ecbde7f589c051afa04c3706a86f7634a124ce977659

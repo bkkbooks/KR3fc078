@@ -90,7 +90,9 @@ markers:
   - {type: line-break, offset: 285, content: '', id: KX_18_dup41, _xml_error: duplicate-id, _xml_original_id: KX_18}
   - {type: punctuation, offset: 285, content: ○, id: KR3fc078_tls_113-bkkpn52}
   - {type: punctuation, offset: 288, content: ○, id: KR3fc078_tls_113-bkkpn53}
+  - {type: substitution, offset: 292, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 304, content: '', id: KR3fc078_tls_001-p56.s19}
   - {type: line-break, offset: 304, content: '', id: KX_19_dup36, _xml_error: duplicate-id, _xml_original_id: KX_19}
+  - {type: substitution, offset: 305, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19475}}
   back: []
-hash: sha256:a7cb8f679841bc7ebf60e1a01f585929e7eb1e52ef0e085522f71f2c096c9969
+hash: sha256:c7ee991552cd17093c4e78a3377b1d1a7fcc9177cf555f9bf1448f399c35a907

@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 解見第四條下求十之對數法置前求尖錐定積時所設之二段至十段定其積一卽十之對數也
-  hash: sha256:e4fad183e0493bbc3f07955234e0e60c44024eb1f2d3e463e482d77a01828d0b
+  text: 解見第四條下求十之對數法置前求尖錐定積時所設之二段至十段定其積一即十之對數也
+  hash: sha256:bade0116095e43860a1048712b6133cb1c0f5fe589f64ef75f0a0aa0c0430590
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:cf0322bc5fcd353411c5ad1146673538ca5b0c6ca7df000b1e59e2c5ef223c59
+hash: sha256:208898ca53e64bd81b22cc39bf26ea97d98ba4f7718b5b7a7a01c1d08062b3d6

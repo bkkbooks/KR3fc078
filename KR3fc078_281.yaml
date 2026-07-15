@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 海甯李善蘭學卽得本表各格三角變垛圖
-  hash: sha256:1488f24a77b1bcac1d35d2d8a3deb7c320b02a77f3f9c787f06e2f0496acba20
+  text: 海寧李善蘭學即得本表各格三角變垛圖
+  hash: sha256:93c4a38e9fdef65691a5da64464f30fe51e7e7d7b7766043d7fa39e82a06425c
 metadata:
   title: 則古昔齋算學十三種
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc078.xml
-hash: sha256:1aece965ef49639ffa0b2c26564c9b5076c81bd73251316317cf9300781dc672
+hash: sha256:86da310e222b6cdff6552fa2ecdde7cf2330f450a41a03f20a20f0dfb0d86b2f
